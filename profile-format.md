@@ -1,4 +1,4 @@
-`{
+```{
     id: "c85ef7d7" // uint32.tohex() profile id
     version:  "c85ef7d7" // uint32.tohex() profile version
     format: "c85ef7d7", // uint32.tohex() format version
@@ -20,4 +20,4 @@
             key: "00c85ef7d79691fe79573b1a7064c19c1a9819ebdbd1faaab1a8ec92344438aaf4",  // uint8.toHex{00 - private, 01-seed}+uint32.toHex 
         }
     ]
-}`
+}```
